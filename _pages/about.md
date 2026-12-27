@@ -18,9 +18,8 @@ My research interests lie in **efficient systems for AI**, especially real-time 
 ## News
 
 <dl class="timeline news">
-  <dt>Latest</dt>
-  <dd>Our paper <a href="#long-wam">Long-WAM</a> has been accepted at <strong>ICLR 2027</strong>.</dd>
   <dt>Dec 2026</dt>
+  <dd>Our paper <a href="#long-wam">Long-WAM</a> has been accepted at <strong>ICLR 2027</strong>.</dd>
   <dd>We released <a href="https://nvlabs.github.io/nanolize/">Nanolize</a>, a tool that simplifies codebases for coding agents.</dd>
   <dt>Nov 2026</dt>
   <dd>We posted our <a href="https://arxiv.org/abs/2611.06179">Chiron preprint</a> on cache management for AI workloads.</dd>

@@ -22,11 +22,12 @@
   --global-text-color-light: #606570;
   --global-border-color: #e4e6ec;
   --global-dark-border-color: var(--global-border-color);
-  --global-link-color: #224b8d;
+  --global-link-color: var(--accent);
   --global-link-color-hover: #a61b35;
   --global-link-color-visited: var(--global-link-color);
   --heading-color: #222531;
   --accent: #6b3fa0;
+  --star-color: #906323;
   --author-color: #5b2d86;
 }
 
@@ -38,11 +39,12 @@ html[data-theme="dark"] {
   --global-text-color-light: #b9becc;
   --global-border-color: #383c48;
   --global-dark-border-color: var(--global-border-color);
-  --global-link-color: #98bfff;
+  --global-link-color: var(--accent);
   --global-link-color-hover: #ff9cb5;
   --global-link-color-visited: var(--global-link-color);
   --heading-color: #f6f6fd;
   --accent: #c5a4fa;
+  --star-color: #d6b175;
   --author-color: #d8bcff;
 }
 
@@ -202,7 +204,8 @@ html[data-theme="dark"] .save-cat {
 }
 .sidebar p, .sidebar li { font: 0.9rem/1.5 var(--serif); }
 .sidebar .author__pronouns { color: var(--global-text-color-light); }
-.sidebar .author__urls a:hover { color: var(--global-link-color); }
+.sidebar .author__urls a { color: var(--global-link-color); }
+.sidebar .author__urls a:hover { color: var(--global-link-color-hover); }
 html[data-theme="dark"] .sidebar .social-icons i { color: inherit; }
 
 @media (max-width: 924px) {
@@ -267,6 +270,7 @@ html[data-theme="dark"] .sidebar .social-icons i { color: inherit; }
 }
 
 .timeline.news { grid-template-columns: 5.5em 1fr; }
+.timeline.news dd { grid-column: 2; }
 .page__content .timeline :is(dt, dd) {
   margin: 0;
   font-family: inherit;
@@ -326,8 +330,6 @@ html[data-theme="dark"] .sidebar .social-icons i { color: inherit; }
   text-decoration: none;
 }
 
-.publication h3 a:not(:hover) { color: var(--heading-color); }
-.publication h3 a:hover, .resources a { color: var(--accent); }
 .authors strong { color: var(--author-color); }
 .authors span { display: inline-block; }
 
@@ -353,7 +355,8 @@ html[data-theme="dark"] .sidebar .social-icons i { color: inherit; }
   margin-left: 0.24rem;
   font-size: 0.78rem;
   white-space: nowrap;
-  color: var(--global-text-color-light);
+  color: var(--star-color);
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
