@@ -9,11 +9,11 @@ redirect_from:
 
 I'm Bohan Zhang (baihuaDaDa), a senior studying computer science in the [ACM Honor Class](https://acm.sjtu.edu.cn) at [Zhiyuan College](https://zhiyuan.sjtu.edu.cn), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn) (SJTU). I expect to graduate in June 2027.
 
-At [MIT HAN-Lab](https://hanlab.mit.edu/), I work with Prof. [Song Han](https://hanlab.mit.edu/songhan) and Dr. [Yukang Chen](https://yukangchen.com/) on real-time inference for long video generation and robot control.
+I am currently working as a research intern at [HAN-Lab](https://hanlab.mit.edu/) of [MIT](https://mit.edu/), supervised by Dr. [Yukang Chen](https://yukangchen.com/) and Prof. [Song Han](https://hanlab.mit.edu/songhan), focusing on inference infrastructure of physical AI.
 
-At SJTU's [SysdomLab](https://chenc10.github.io/team/), I work with Prof. [Chen Chen](https://chenc10.github.io/) on how language models can adapt caching policies as AI workloads change.
+I am also working at SJTU System Wisdom Lab ([SysdomLab](https://chenc10.github.io/team/)), mentored by Prof. [Chen Chen](https://chenc10.github.io/), associate professor in [John Hopcroft Center for Computer Science](https://jhc.sjtu.edu.cn) at SJTU, focusing on agent for machine learning systems.
 
-I study **systems for AI**. I'm especially interested in building agents that can optimize GPU kernels, inference pipelines, and scheduling policies, then test whether their changes make the system faster without changing its behavior.
+My research interests lie in **efficient systems for AI**, especially real-time inference for long-horizon video and physical AI, as well as storage and caching for AI. I currently focus on **agents for systems**, exploring how they can automatically build efficient, verifiable kernels, pipelines, and even entire systems.
 
 ## News
 
