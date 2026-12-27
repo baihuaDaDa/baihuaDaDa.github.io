@@ -2,9 +2,30 @@
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
+    {% if page.url == "/" %}
+    <nav class="home-nav" aria-label="Contents">
+      <a class="home-brand" href="#main" aria-label="Bohan Zhang, back to top">
+        <img src="{{ base_path }}/images/favicon.svg?v=bz2" alt="" width="32" height="32">
+        {{ site.author.github }}
+      </a>
+      <button class="contents-toggle" type="button" aria-expanded="false" aria-controls="home-contents">
+        Contents <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </button>
+      <div id="home-contents">
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#personal-projects">Personal Projects</a>
+        <a href="#internships--teaching-services">Internships &amp; Teaching</a>
+        <a href="#honors">Honors</a>
+      </div>
+      <button id="theme-toggle" type="button" aria-label="Toggle color theme">
+        <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+    </nav>
+    {% else %}
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+        <button class="hidden" aria-label="More navigation links"><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
           {% for link in site.data.navigation.main %}
@@ -22,5 +43,6 @@
         <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
+    {% endif %}
   </div>
 </div>

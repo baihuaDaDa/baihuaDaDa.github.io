@@ -1,0 +1,63 @@
+- id: long-wam
+  width: 900
+  height: 542
+  title: "Long-WAM: Scaling the Context of World-Action Models"
+  venue: ICLR 2027
+  authors: "Wei Huang*, Bohan Zhang*, Chenzhi Liu, Isabella Liu, Shuai Yang, Weian Mao, Luozhou Wang, Yicheng Xiao, Weifeng Lin, Qixin Hu, Bryan Chu, Sifei Liu, Jim (Linxi) Fan, Xiaojuan Qi, Song Han, Yukang Chen"
+  figure: Long-WAM uses visual history to predict video and robot actions in parallel.
+  arxiv: "2610.10528"
+  repo: NVlabs/LongLive
+  code_path: /tree/main/Long-WAM
+  project: https://nvlabs.github.io/LongLive/Long-WAM/
+  models: https://huggingface.co/collections/Efficient-Large-Model/long-wam
+  video: https://www.youtube.com/watch?v=sQGoMf6au1Y
+  highlights:
+    - Long-WAM learns from videos without action labels, then jointly predicts future frames and robot actions.
+    - Autoregressive pretraining helps robots use longer visual histories. On RoboCasa GR-1, adding 19.2 seconds of history raised success from **63.3% to 78.7%**.
+    - Streaming video encoding and asynchronous execution let the robot plan while moving. A Unitree G1 completed **19 of 20** dynamic cup-stacking trials.
+
+- id: nanolize
+  width: 900
+  height: 316
+  title: Nanolize Code with Agents
+  venue: Preprint, 2026
+  authors: "Yukang Chen*, Weian Mao*, Yi Ge*, Tianhe Ren*, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han"
+  figure: Detectron2’s dependency graph before and after Nanolize rewrites the repository.
+  arxiv: "2612.10354"
+  repo: NVlabs/nanolize
+  project: https://nvlabs.github.io/nanolize/
+  video: https://youtu.be/xcmsp6PqqwI
+  highlights:
+    - Nanolize shrinks repositories for coding agents while preserving the behavior of selected features.
+    - One agent rewrites the code from a specification. Another builds tests from the original repository without seeing the rewrite.
+    - Across 23 repositories, the rewrites passed **1,318 checks**. Agents used **36.5% fewer tokens** to understand the rewritten Detectron2 code.
+
+- id: chiron
+  width: 900
+  height: 518
+  title: "Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads"
+  venue: Preprint, 2026
+  authors: "Bohan Zhang, Renshu Ge, Tianze Wang, Chen Chen"
+  figure: Chiron separates background policy recommendations from file reads and cache decisions.
+  arxiv: "2611.06179"
+  highlights:
+    - AI workloads change how they access files between phases, so a cache policy that works well in one phase can stall GPUs in the next.
+    - An LLM recommends policy changes in the background. Chiron’s local controller checks each recommendation and handles prefetching and eviction without waiting for the LLM.
+    - Across nine AI workloads, Chiron on JuiceFS reduced job completion time by **14.3–41.2%** over the best baseline for each workload.
+
+- id: longlive
+  width: 1482
+  height: 427
+  title: "LongLive-2.0: An NVFP4 Parallel Infrastructure for Long Video Generation"
+  venue: Preprint, 2026
+  authors: "Yukang Chen*, Luozhou Wang*, Wei Huang*, Shuai Yang*, Bohan Zhang, Yicheng Xiao, Ruihang Chu, Weian Mao, Qixin Hu, Shaoteng Liu, Yuyang Zhao, Huizi Mao, Ying-Cong Chen, Enze Xie, Xiaojuan Qi, Song Han"
+  figure: Overview of LongLive-2.0 training and inference, from autoregressive training and distillation to NVFP4 inference and asynchronous video decoding.
+  arxiv: "2605.18739"
+  repo: NVlabs/LongLive
+  code_path: /tree/main/LongLive2.0
+  project: https://nvlabs.github.io/LongLive/LongLive2/
+  models: https://huggingface.co/Efficient-Large-Model/LongLive-2.0-5B-NVFP4-S2
+  highlights:
+    - LongLive-2.0 brings NVFP4 to both training and inference for long video generation.
+    - Balanced sequence parallelism pairs clean video history with noisy target frames on each GPU. Combined with NVFP4, it speeds up training by up to **2.15×**.
+    - With 4-bit inference, NVFP4 KV cache compression, and asynchronous VAE decoding, the 5B model reaches **45.7 FPS** on an NVIDIA GB200.

@@ -1,0 +1,43 @@
+<div class="publication-list">
+  {% for pub in site.data.home_publications %}
+    {% assign paper = "https://arxiv.org/abs/" | append: pub.arxiv %}
+    {% assign figure = "/images/publications/" | append: pub.id | append: ".png" | relative_url %}
+    <article class="publication" id="{{ pub.id }}">
+      <div class="publication-media">
+        <span class="venue">{{ pub.venue }}</span>
+        <a href="{{ figure }}" aria-label="Enlarge figure for {{ pub.title | escape }}">
+          <img src="{{ figure }}" width="{{ pub.width }}" height="{{ pub.height }}" loading="lazy" alt="{{ pub.figure | escape }}">
+        </a>
+      </div>
+      <div>
+        <div class="publication-heading">
+          <h3><a href="{{ paper }}">{{ pub.title | escape }}</a></h3>
+          {% if pub.repo %}
+            <a href="https://github.com/{{ pub.repo }}/stargazers" data-repo="{{ pub.repo }}" hidden><i class="fab fa-github" aria-hidden="true"></i><span></span></a>
+          {% endif %}
+        </div>
+        {% assign authors = pub.authors | split: ", " %}
+        <p class="authors">
+          {% for author in authors %}
+            {% assign name = author | remove: "*" %}
+            <span>{% if name == site.author.name %}<strong>{{ name | escape }}</strong>{% else %}{{ name | escape }}{% endif %}{% if author contains "*" %}<sup>*</sup>{% endif %}{% unless forloop.last %},{% endunless %}</span>
+          {% endfor %}
+        </p>
+        <ul>
+          {% for highlight in pub.highlights %}
+            <li>{{ highlight | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+          {% endfor %}
+        </ul>
+        <div class="resources">
+          <a href="{{ paper }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+          {% if pub.repo %}
+            <a href="https://github.com/{{ pub.repo }}{{ pub.code_path }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+          {% endif %}
+          {% if pub.project %}<a href="{{ pub.project }}">Project</a>{% endif %}
+          {% if pub.models %}<a href="{{ pub.models }}">Hugging Face</a>{% endif %}
+          {% if pub.video %}<a href="{{ pub.video }}">Video</a>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
