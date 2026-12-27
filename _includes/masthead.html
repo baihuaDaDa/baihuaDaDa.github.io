@@ -5,7 +5,20 @@
     {% if page.url == "/" %}
     <nav class="home-nav" aria-label="Contents">
       <a class="home-brand" href="#main" aria-label="Bohan Zhang, back to top">
-        <img src="{{ base_path }}/images/favicon.svg?v=bz2" alt="" width="32" height="32">
+        <svg class="save-cat" viewBox="0 0 100 100" width="36" height="36" shape-rendering="crispEdges" aria-hidden="true">
+          <g class="save-cat__jump">
+            <path fill="var(--cat-fur)" d="M10 29H18V36H25V43H48V36H55V29H63V51H76V66H83V44H92V74H84V82H76V89H11V81H5V51H10Z"/>
+            <path fill="#bea768" d="M14 46V39H19V46ZM54 46V39H59V46Z"/>
+            <path class="save-cat__eyes" fill="var(--cat-eyes)" d="M17 56H24V66H17ZM44 56H51V66H44Z"/>
+            <path fill="#ad8bc6" d="M31 67H37V71H31Z"/>
+            <path fill="var(--global-bg-color)" d="M15 84H24V89H15ZM45 84H54V89H45ZM68 79H82V82H68Z"/>
+            <path fill="#77824e" d="M32 43V30H23V25H32V19H36V32H42V28H48V34H42V38H36V43Z"/>
+            <g class="save-cat__flower">
+              <path fill="#bd5430" d="M30 5H40V11H46V20H40V25H30V20H24V11H30Z"/>
+              <path fill="#efd170" d="M32 13H38V19H32Z"/>
+            </g>
+          </g>
+        </svg>
         {{ site.author.github }}
       </a>
       <button class="contents-toggle" type="button" aria-expanded="false" aria-controls="home-contents">

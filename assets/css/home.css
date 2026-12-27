@@ -102,6 +102,35 @@ body, .masthead__inner-wrap, .author__urls-wrapper, .sidebar .btn,
   letter-spacing: -0.025em;
 }
 .home-nav .home-brand { padding-block: 0; }
+.save-cat {
+  --cat-fur: #252333;
+  --cat-eyes: #fff9e8;
+  overflow: visible;
+  flex: none;
+}
+html[data-theme="dark"] .save-cat {
+  --cat-fur: #bfbacd;
+  --cat-eyes: #312239;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-brand:is(:hover, :focus-visible) .save-cat__jump {
+    animation: cat-jump 1.6s steps(4) 2;
+  }
+  .home-brand:is(:hover, :focus-visible) .save-cat__eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: cat-blink 1.6s ease-in-out 2;
+  }
+  .home-brand:is(:hover, :focus-visible) .save-cat__flower {
+    animation: cat-flower 1.6s steps(3) 2;
+  }
+  @keyframes cat-jump { 50% { transform: translateY(-7px); } }
+  @keyframes cat-flower { 50% { transform: translateY(-5px); } }
+  @keyframes cat-blink {
+    35%, 49% { transform: scaleY(1); }
+    41% { transform: scaleY(0.05); }
+  }
+}
 #home-contents { gap: inherit; }
 .home-nav #theme-toggle { font-size: 1rem; width: 2rem; }
 .contents-toggle { display: none; }

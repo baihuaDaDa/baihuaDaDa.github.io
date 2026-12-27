@@ -3,12 +3,12 @@
 	"short_name": "baihuaDaDa",
 	"icons": [
 		{
-			"src": "favicon-192x192.png?v=bz2",
+			"src": "favicon-192x192.png?v=cat1",
 			"sizes": "192x192",
 			"type": "image/png"
 		},
 		{
-			"src": "favicon-512x512.png?v=bz2",
+			"src": "favicon-512x512.png?v=cat1",
 			"sizes": "512x512",
 			"type": "image/png"
 		}

@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Baihua · Bohan Zhang</title>
-  <defs>
-    <linearGradient id="bloom" x2=".7" y2="1">
-      <stop stop-color="#7655c2"/>
-      <stop offset="1" stop-color="#ca2858"/>
-    </linearGradient>
-  </defs>
-  <path fill="url(#bloom)" d="M55.5 22.3
-    A9.8 9.8 0 0 1 55.5 41.7 A9.8 9.8 0 0 1 41.7 55.5
-    A9.8 9.8 0 0 1 22.3 55.5 A9.8 9.8 0 0 1 8.5 41.7
-    A9.8 9.8 0 0 1 8.5 22.3 A9.8 9.8 0 0 1 22.3 8.5
-    A9.8 9.8 0 0 1 41.7 8.5 A9.8 9.8 0 0 1 55.5 22.3Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M16 12H32C49 12 51 26 41 31C55 36 51 52 34 52H16Z
-    M23 20H39V25L28 38H35Q41 38 41 44H23V39L34 26H29Q23 26 23 20Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Baihua · 存档猫</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .fur { fill: #bfbacd; }
+      .eyes { fill: #312239; }
+    }
+  </style>
+  <path class="fur" fill="#252333" d="M1 5H3V6H4V7H8V6H9V5H11V8H12V11H13V7H15V12H14V13H12V15H2V14H1V13H0V8H1Z"/>
+  <path fill="#bea768" d="M2 6H3V7H2ZM9 6H10V7H9Z"/>
+  <path class="eyes" fill="#fff9e8" d="M3 9H4V11H3ZM7 9H8V11H7Z"/>
+  <path fill="#ad8bc6" d="M5 11H6V12H5Z"/>
+  <path fill="#77824e" d="M5 7V5H4V4H6V5H7V4H8V6H6V7Z"/>
+  <path fill="#bd5430" d="M5 0H7V1H8V3H7V4H5V3H4V1H5Z"/>
+  <path fill="#efd170" d="M5 1H7V3H5Z"/>
 </svg>
